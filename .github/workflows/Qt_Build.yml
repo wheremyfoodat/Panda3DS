@@ -25,6 +25,10 @@ jobs:
       with:
         arch: win64_msvc2022_64
 
+    - name: Install unzip
+      shell: powershell
+      run: choco install unzip -y --no-progress
+
     - name: Setup Vulkan SDK
       uses: humbletim/setup-vulkan-sdk@main
       with:
