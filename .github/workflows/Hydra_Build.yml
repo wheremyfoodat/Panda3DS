@@ -19,6 +19,10 @@ jobs:
     - name: Fetch submodules
       run: git submodule update --init --recursive
 
+    - name: Install unzip
+      shell: powershell
+      run: choco install unzip -y --no-progress
+
     - name: Setup Vulkan SDK
       uses: humbletim/setup-vulkan-sdk@main
       with:
